@@ -1,0 +1,239 @@
+/* Readability pass: metadata is kept legible at phone scale.
+   Key copy stays at 13–17 px; the smallest labels are reserved for
+   technical metadata, never instructions. */
+
+.eyebrow { font-size: 10px; }
+.mono-label { font-size: 9.5px; }
+.score-float-kicker { font-size: 8px; }
+.welcome-foot, .verified-float { font-size: 8.5px; }
+.fineprint { font-size: 11px; }
+.stage-overline, .stage-badge { font-size: 10px; }
+.stage-foot, .rail-foot { font-size: 9px; }
+.rail-meta { font-size: 10.5px; }
+.screen-nav button span { font-size: 10px; }
+
+.location-copy strong { font-size: 14px; }
+.location-copy small { font-size: 12px; }
+.quick-chip { font-size: 12px; }
+.snapshot-weather strong { font-size: 13px; }
+.snapshot-weather small { font-size: 11.5px; }
+.snapshot-alert strong { font-size: 13px; }
+.snapshot-alert small { font-size: 11.5px; }
+.snapshot-ok { font-size: 11.5px; }
+.section-head h2 { font-size: 19px; }
+.route-mini-title { font-size: 15px; }
+.route-mini-meta { font-size: 12px; }
+.route-mini-body { padding: 13px 13px 14px; }
+.pill { font-size: 9.5px; padding: 4px 7px; }
+.place-mini-copy strong { font-size: 12.5px; }
+.place-mini-copy small { font-size: 10.5px; }
+.recent-copy strong { font-size: 12px; }
+.recent-copy small { font-size: 10.5px; }
+.score-pill { font-size: 16px; }
+.score-pill small { font-size: 8px; }
+
+.map-search span { font-size: 14px; }
+.filter-chip { font-size: 11px; }
+.map-place-copy strong { font-size: 13.5px; }
+.map-place-copy small { font-size: 11px; }
+.verified-line { font-size: 9.5px; }
+.report-fab { font-size: 12px; }
+.map-sheet-head h2 { font-size: 28px; }
+
+.segmented button { font-size: 12px; }
+.alert-summary strong { font-size: 12.5px; }
+.alert-summary small { font-size: 10.5px; }
+.alert-type { font-size: 9px; }
+.alert-card h2 { font-size: 16px; }
+.alert-status { font-size: 8.5px; }
+.alert-card-body { font-size: 13px; }
+.alert-card-meta { font-size: 9.5px; }
+
+.topbar-title h1 { font-size: 17px; }
+.trip-row small { font-size: 8.5px; }
+.trip-row strong { font-size: 13px; }
+.leave-now { font-size: 11.5px; }
+.route-choice-head h2 { font-size: 17px; }
+.route-choice-head p { font-size: 11.5px; }
+.verified-stamp { font-size: 9px; }
+.recommended { font-size: 8px; }
+.score-badge strong { font-size: 16px; }
+.score-badge small { font-size: 8px; }
+.route-note { font-size: 11px; }
+.text-link--small { font-size: 12px; }
+
+.detail-summary { font-size: 12.5px; }
+.verification-stamp { font-size: 10px; }
+.stamp-id { font-size: 8.5px; }
+.attribute small { font-size: 9.5px; }
+.attribute strong { font-size: 11.5px; }
+.detail-section-head h2 { font-size: 16px; }
+.detail-copy { font-size: 13px; }
+.step-list strong { font-size: 12px; }
+.step-list small { font-size: 10.5px; }
+.step-list .mono { font-size: 9px; }
+.before-card strong { font-size: 11.5px; }
+.before-card p { font-size: 10.5px; }
+.report-link { font-size: 11.5px; }
+.map-legend { font-size: 8.5px; }
+.sticky-cta .btn { font-size: 15px; }
+
+.nav-top-title span { font-size: 12px; }
+.nav-top-title small { font-size: 9px; }
+.sharing-chip, .sharing-chip button { font-size: 10px; }
+.instruction-copy > p:last-child { font-size: 11px; }
+.map-scale { font-size: 8.5px; }
+.voice-state { font-size: 9.5px; }
+.nav-current h2 { font-size: 17px; }
+.nav-current p:last-child { font-size: 11.5px; }
+.nav-time span { font-size: 8px; }
+.progress-labels { font-size: 8.5px; }
+.nav-actions button { font-size: 10px; }
+.nav-barrier strong { font-size: 10.5px; }
+.nav-barrier small { font-size: 9.5px; }
+.nav-next-card small:first-child { font-size: 8px; }
+.nav-next-card strong { font-size: 10.5px; }
+.nav-next-card small:last-child { font-size: 9.5px; }
+.nav-next-card > .mono { font-size: 9.5px; }
+.nav-end-link { font-size: 11px; }
+
+.arrival-place { font-size: 13px; }
+.arrival-summary { font-size: 9.5px; }
+.verify-block h2 { font-size: 17px; }
+.verify-block p { font-size: 11.5px; }
+.verify-choice { font-size: 12px; }
+.save-row strong { font-size: 12px; }
+.save-row small { font-size: 10.5px; }
+.arrival-links button { font-size: 9.5px; }
+
+.place-address { font-size: 12px; }
+.glance small { font-size: 9.5px; }
+.glance strong { font-size: 11px; }
+.audit-photo span { font-size: 8px; }
+.audit-label { font-size: 8px; }
+
+.report-intro h2 { font-size: 18px; }
+.report-intro p { font-size: 12px; }
+.barrier-option { min-height: 90px; }
+.barrier-option > span:nth-child(2) { font-size: 12px; }
+.barrier-option small { font-size: 10px; }
+.report-tip { font-size: 10.5px; }
+.photo-drop strong { font-size: 12px; }
+.photo-drop small { font-size: 10px; }
+.report-location strong { font-size: 11.5px; }
+.report-location small { font-size: 10px; }
+.field-label { font-size: 11.5px; }
+.field-label span { font-size: 9.5px; }
+.severity { font-size: 10px; }
+.note-field { font-size: 12px; }
+.report-success > p:not(.eyebrow) { font-size: 12px; }
+.success-status strong { font-size: 11px; }
+.success-status small { font-size: 9.5px; }
+
+.plus-hero > p:last-of-type { font-size: 13px; }
+.plus-route-label { font-size: 8.5px; }
+.comparison-head { font-size: 9px; }
+.comparison-row { font-size: 11.5px; min-height: 36px; }
+.comparison-row .no { font-size: 10px; }
+.billing-toggle button { font-size: 10.5px; }
+.billing-toggle button span { font-size: 8px; }
+.price-period { font-size: 11px; }
+.price-note { font-size: 10px; }
+.plus-fineprint { font-size: 10.5px; line-height: 1.55; }
+.trust-note { margin-top: 30px; font-size: 10px; }
+
+.profile-copy h2 { font-size: 15px; }
+.profile-copy p { font-size: 10.5px; }
+.plus-badge { font-size: 8px; }
+.access-summary h2 { font-size: 16px; }
+.access-summary p:last-child { font-size: 11px; }
+.you-section-label { font-size: 8.5px; }
+.settings-row strong { font-size: 12px; }
+.settings-row small { font-size: 10px; }
+.you-version { font-size: 8px; }
+
+/* Theme hardening: elements that must stay dark regardless of system theme. */
+:root {
+  --on-signal: #0b1f2a;
+  --on-teal: #ffffff;
+}
+[data-theme="dark"] {
+  --on-teal: #07141b;
+}
+
+.screen--welcome {
+  --ink: #0b1f2a;
+  --paper: #f7f3ea;
+  --teal: #0e6b6b;
+  --teal-deep: #084c4c;
+  --muted: rgba(247, 243, 234, 0.64);
+  background: #0b1f2a;
+  color: #f7f3ea;
+}
+.phone[data-screen="welcome"] .statusbar {
+  background: #0b1f2a;
+  color: #f7f3ea;
+}
+.plus-hero {
+  --ink: #0b1f2a;
+  --paper: #f7f3ea;
+  --muted: rgba(247, 243, 234, 0.65);
+  background: #0b1f2a;
+  color: #f7f3ea;
+}
+
+.brand-mark { background: var(--ink); color: var(--canvas); }
+.brand-mark--paper { background: var(--paper); color: var(--ink); }
+.screen-nav button.is-current { background: var(--ink); color: var(--canvas); }
+.avatar, .profile-avatar { color: var(--canvas); }
+
+.score-pill,
+.score-badge,
+.alert-summary,
+.filter-chip.is-selected,
+.chip-wrap .filter-chip.is-selected,
+.audit-label,
+.toast {
+  background: #0b1f2a;
+  color: #f7f3ea;
+  border-color: #0b1f2a;
+}
+
+.btn { color: var(--on-teal); }
+.btn--secondary,
+.btn--secondary:hover { color: var(--ink); }
+.btn--signal { color: var(--on-signal); }
+.btn--signal:hover { color: var(--on-signal); }
+.weather-mark,
+.recommended,
+.instruction-arrow,
+.before-icon,
+.map-pin--quiet { color: var(--on-signal); }
+.map-pin--toilet { color: var(--on-teal); }
+.alert-summary small { color: rgba(247, 243, 234, 0.6); }
+.score-float { background: #f7f3ea; color: #0b1f2a; }
+
+/* Report: keep the first step grounded with nearby verification context. */
+.report-recent { margin-top: 14px; padding-top: 10px; border-top: 1px solid var(--line); }
+.report-recent-head { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
+.report-recent-head .eyebrow { margin: 0; }
+.report-recent-row { display: flex; align-items: center; gap: 8px; padding: 8px 0; border-top: 1px solid var(--line); }
+.report-recent-row:first-of-type { margin-top: 5px; }
+.report-recent-icon { width: 27px; height: 27px; border-radius: 8px; background: var(--surface-raised); color: var(--teal-deep); display: grid; place-items: center; flex: none; }
+.report-recent-icon--ok { background: var(--teal-soft); }
+.report-recent-icon .icon { width: 14px; height: 14px; stroke-width: 2.2; }
+.report-recent-row > span:nth-child(2) { display: flex; flex-direction: column; flex: 1; line-height: 1.25; min-width: 0; }
+.report-recent-row strong { font-size: 11px; }
+.report-recent-row small { font-size: 9.5px; color: var(--muted); }
+.report-recent-status { padding: 3px 4px; border-radius: 4px; background: var(--teal-soft); color: var(--teal-deep); font-family: var(--font-mono); font-size: 8px; letter-spacing: 0.04em; }
+.report-success { display: flex; flex-direction: column; justify-content: center; }
+
+/* Plus: keep the primary CTA and free exit in the first viewport. */
+.plus-hero { padding: 18px 18px 10px; }
+.plus-hero h1 { font-size: 40px; }
+.plus-route-art { height: 74px; margin: 7px -8px -2px; }
+.plus-route-label { top: auto; bottom: 0; right: 4px; }
+.comparison-head { padding: 7px 0 5px; }
+.comparison-row { min-height: 32px; }
+.billing-block { margin: 12px 0 10px; padding: 10px; }
+.price { font-size: 34px; }

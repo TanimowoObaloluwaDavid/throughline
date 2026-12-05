@@ -1,0 +1,17 @@
+# OS files
+.DS_Store
+
+# Tooling
+.idea/
+.dart_tool/
+build/
+node_modules/
+__pycache__/
+*.pyc
+
+# Flutter local artifacts
+.flutter-plugins-dependencies
+
+# Python local server artifacts
+__pycache__/
+*.py[cod]

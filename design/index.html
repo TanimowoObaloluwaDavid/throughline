@@ -1,0 +1,1109 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Throughline — Visual prototype</title>
+  <meta name="description" content="High-fidelity visual prototype for Throughline, the access navigation app. Every body has a way through.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;500;700&family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="readability.css">
+</head>
+<body data-theme="light">
+
+  <svg class="svg-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-route" viewBox="0 0 24 24">
+      <circle cx="5.5" cy="18.5" r="2.2"/>
+      <circle cx="18.5" cy="5.5" r="2.2"/>
+      <path d="M7.7 18.5h4.1a3.9 3.9 0 0 0 0-7.8 3.9 3.9 0 0 1 0-7.8h4.5"/>
+    </symbol>
+    <symbol id="i-map" viewBox="0 0 24 24">
+      <path d="m3 6.6 6-2.4 6 2.4 6-2.4v12.8l-6 2.4-6-2.4-6 2.4V6.6Z"/>
+      <path d="M9 4.2v12.8M15 6.6v12.8"/>
+    </symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24">
+      <path d="M18 9.2a6 6 0 0 0-12 0c0 5-2 6.4-2 6.4h16s-2-1.4-2-6.4Z"/>
+      <path d="M10.2 19a2 2 0 0 0 3.6 0"/>
+    </symbol>
+    <symbol id="i-user" viewBox="0 0 24 24">
+      <circle cx="12" cy="8" r="3.5"/>
+      <path d="M5 20c.7-3.5 3.4-5.5 7-5.5s6.3 2 7 5.5"/>
+    </symbol>
+    <symbol id="i-search" viewBox="0 0 24 24">
+      <circle cx="10.8" cy="10.8" r="6.3"/>
+      <path d="m16 16 4.2 4.2"/>
+    </symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24">
+      <rect x="9" y="3" width="6" height="11" rx="3"/>
+      <path d="M5.8 11.5a6.2 6.2 0 0 0 12.4 0M12 17.7V21M9 21h6"/>
+    </symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24">
+      <path d="M20 10c0 5.2-8 11-8 11S4 15.2 4 10a8 8 0 1 1 16 0Z"/>
+      <circle cx="12" cy="10" r="2.4"/>
+    </symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24">
+      <path d="m9 5 7 7-7 7"/>
+    </symbol>
+    <symbol id="i-chevron-down" viewBox="0 0 24 24">
+      <path d="m5 9 7 7 7-7"/>
+    </symbol>
+    <symbol id="i-arrow-left" viewBox="0 0 24 24">
+      <path d="M20 12H4M10 6l-6 6 6 6"/>
+    </symbol>
+    <symbol id="i-close" viewBox="0 0 24 24">
+      <path d="m5 5 14 14M19 5 5 19"/>
+    </symbol>
+    <symbol id="i-share" viewBox="0 0 24 24">
+      <circle cx="18" cy="5" r="2.5"/>
+      <circle cx="6" cy="12" r="2.5"/>
+      <circle cx="18" cy="19" r="2.5"/>
+      <path d="m8.2 10.8 7.6-4.5M8.2 13.2l7.6 4.5"/>
+    </symbol>
+    <symbol id="i-bookmark" viewBox="0 0 24 24">
+      <path d="M6 4.5A1.5 1.5 0 0 1 7.5 3h9A1.5 1.5 0 0 1 18 4.5V21l-6-4-6 4V4.5Z"/>
+    </symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24">
+      <path d="M4 7h10M18 7h2M4 17h2M10 17h10"/>
+      <circle cx="16" cy="7" r="2"/>
+      <circle cx="8" cy="17" r="2"/>
+    </symbol>
+    <symbol id="i-locate" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="6"/>
+      <path d="M12 2v3M12 19v3M2 12h3M19 12h3"/>
+      <circle cx="12" cy="12" r="2"/>
+    </symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24">
+      <path d="m12 3 9 5-9 5-9-5 9-5Z"/>
+      <path d="m3 12 9 5 9-5M3 16l9 5 9-5"/>
+    </symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24">
+      <path d="M12 4v16M4 12h16"/>
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24">
+      <path d="m4 12.5 5 5L20 6.5"/>
+    </symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9"/>
+      <path d="M12 7v5.4l3.5 2"/>
+    </symbol>
+    <symbol id="i-walk" viewBox="0 0 24 24">
+      <circle cx="14" cy="4.5" r="2"/>
+      <path d="m11 21 2.3-6.5L10 12l-1.5-5 4.5-1 3 4 3 1M9.5 21 8 16"/>
+    </symbol>
+    <symbol id="i-lift" viewBox="0 0 24 24">
+      <rect x="4" y="3" width="16" height="18" rx="2"/>
+      <path d="M12 3v18M8 8l2-2 2 2M16 16l-2 2-2-2"/>
+    </symbol>
+    <symbol id="i-stairs" viewBox="0 0 24 24">
+      <path d="M3 20h4v-4h4v-4h4V8h4V4"/>
+    </symbol>
+    <symbol id="i-construction" viewBox="0 0 24 24">
+      <path d="M12 4 3 20h18L12 4Z"/>
+      <path d="M12 9v5M12 17.3v.2"/>
+    </symbol>
+    <symbol id="i-surface" viewBox="0 0 24 24">
+      <path d="M3 8c2-3 4-3 6 0s4 3 6 0 4-3 6 0M3 14c2-3 4-3 6 0s4 3 6 0 4-3 6 0M3 20c2-3 4-3 6 0s4 3 6 0 4-3 6 0"/>
+    </symbol>
+    <symbol id="i-entrance" viewBox="0 0 24 24">
+      <path d="M4 21V4h12v17M2 21h20"/>
+      <path d="M16 12h2"/>
+      <circle cx="12" cy="12" r="1"/>
+    </symbol>
+    <symbol id="i-noise" viewBox="0 0 24 24">
+      <path d="M4 9v6h4l5 4V5L8 9H4Z"/>
+      <path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12"/>
+    </symbol>
+    <symbol id="i-light" viewBox="0 0 24 24">
+      <path d="M9 18h6M10 21h4M8.4 14.5a6 6 0 1 1 7.2 0c-1 .8-1.6 1.7-1.6 3.5h-4c0-1.8-.6-2.7-1.6-3.5Z"/>
+    </symbol>
+    <symbol id="i-toilet" viewBox="0 0 24 24">
+      <path d="M5 4v7a4 4 0 0 0 4 4h5l1 5"/>
+      <path d="M5 11h11"/>
+      <path d="M17 5v4M15 7h4"/>
+    </symbol>
+    <symbol id="i-bench" viewBox="0 0 24 24">
+      <path d="M3 10h18M4 14h16M6 10v9M18 10v9"/>
+      <path d="M3 7h18"/>
+    </symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24">
+      <path d="M4 8h3l1.5-2h7L17 8h3v11H4V8Z"/>
+      <circle cx="12" cy="13.5" r="3.2"/>
+    </symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24">
+      <path d="M12 3 20 6v5c0 5-3.4 8.3-8 10-4.6-1.7-8-5-8-10V6l8-3Z"/>
+      <path d="m8.5 12 2.2 2.2 4.8-4.7"/>
+    </symbol>
+    <symbol id="i-turn-right" viewBox="0 0 48 48">
+      <path d="M12 39V24.5C12 18.7 16.7 14 22.5 14H34"/>
+      <path d="m27 7 8 7-8 7"/>
+    </symbol>
+    <symbol id="i-audio" viewBox="0 0 24 24">
+      <path d="M4 9v6h4l5 4V5L8 9H4Z"/>
+      <path d="M16 9a4 4 0 0 1 0 6"/>
+    </symbol>
+    <symbol id="i-help" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9"/>
+      <path d="M9.5 9.2a2.6 2.6 0 1 1 4 2.2c-1 .6-1.5 1.2-1.5 2.4M12 17v.2"/>
+    </symbol>
+    <symbol id="i-report" viewBox="0 0 24 24">
+      <path d="M5 21V4M5 4h11l-2 3 2 3H5"/>
+    </symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24">
+      <path d="M7 3h10v18H7V3Z"/>
+      <path d="M10 18h4"/>
+    </symbol>
+    <symbol id="i-cup" viewBox="0 0 24 24">
+      <path d="M4 8h13v6a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5V8Z"/>
+      <path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17M6 4v2M10 3v3M14 4v2"/>
+    </symbol>
+    <symbol id="i-edit" viewBox="0 0 24 24">
+      <path d="m4 20 4.5-1 10-10-3.5-3.5-10 10L4 20Z"/>
+      <path d="m13.5 7 3.5 3.5"/>
+    </symbol>
+    <symbol id="i-arrow-swap" viewBox="0 0 24 24">
+      <path d="M4 8h14M14 4l4 4-4 4M20 16H6M10 12l-4 4 4 4"/>
+    </symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24">
+      <rect x="5" y="10" width="14" height="11" rx="2"/>
+      <path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3"/>
+    </symbol>
+    <symbol id="i-play" viewBox="0 0 24 24">
+      <path d="M8 5v14l11-7L8 5Z"/>
+    </symbol>
+    <symbol id="i-info" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9"/>
+      <path d="M12 11v6M12 7v.2"/>
+    </symbol>
+
+    <symbol id="map-base" viewBox="0 0 390 320">
+      <rect width="390" height="320" fill="var(--map-bg)"/>
+      <g stroke="var(--map-grid)" stroke-width=".7">
+        <path d="M0 48h390M0 96h390M0 144h390M0 192h390M0 240h390M48 0v320M96 0v320M144 0v320M192 0v320M240 0v320M288 0v320M336 0v320"/>
+      </g>
+      <path fill="var(--map-park)" d="M26 24h104v54H26zM276 212h92v72h-92zM218 20h70v42h-70z"/>
+      <path fill="var(--map-water)" d="M0 262c60-20 103 12 154 0s86-35 132-20 70 22 104 16v62H0v-58Z"/>
+      <g fill="var(--map-building)" stroke="var(--map-building-edge)" stroke-width=".7">
+        <path d="M18 100h46v55H18zM76 102h58v38H76zM148 100h38v58h-38zM248 96h64v52h-64zM320 74h55v75h-55zM18 172h55v58H18zM88 158h48v72H88zM148 166h52v48h-52zM214 154h48v50h-48zM270 162h38v62h-38zM318 168h54v46h-54z"/>
+        <path d="M68 60h32v30H68zM112 58h46v32h-46zM198 74h28v22h-28zM238 64h20v24h-20zM306 22h54v38h-54z"/>
+      </g>
+      <g fill="none" stroke="var(--map-road-major)" stroke-linecap="round">
+        <path stroke-width="13" d="M-10 86c74 10 119 8 180-4s130-18 230-6"/>
+        <path stroke-width="13" d="M-8 154c84-6 120 8 188 4s125-4 218 12"/>
+        <path stroke-width="13" d="M-8 236c80 2 126-8 195-10s124 12 208 8"/>
+        <path stroke-width="13" d="M60-12c8 68-2 120 4 180s8 100 4 164"/>
+        <path stroke-width="13" d="M222-12c-6 74 12 120 8 188s-8 92 0 156"/>
+        <path stroke-width="13" d="M334-12c-8 82 10 132 2 202s-10 84-2 142"/>
+      </g>
+      <g fill="none" stroke="var(--map-road-minor)" stroke-width="5" stroke-linecap="round">
+        <path d="M20 120h206M20 202h350M106 40v216M166 36v242M282 34v246"/>
+      </g>
+      <g fill="var(--map-label)" font-family="'IBM Plex Mono', monospace" font-size="6.8" letter-spacing="1.15">
+        <text x="36" y="54">ST JAMES'S PARK</text>
+        <text x="250" y="248">SOUTH BANK</text>
+        <text x="178" y="292">RIVER THAMES</text>
+        <text x="74" y="136">WESTMINSTER</text>
+        <text x="232" y="122">WATERLOO</text>
+      </g>
+    </symbol>
+
+    <symbol id="route-a" viewBox="0 0 390 320">
+      <path fill="none" stroke="var(--route-shadow)" stroke-width="15" stroke-linecap="round" d="M46 286c54-4 58-40 90-52s50 3 70-26 18-58 54-72 38-8 62-18"/>
+      <path fill="none" stroke="var(--route-main)" stroke-width="10" stroke-linecap="round" d="M46 286c54-4 58-40 90-52s50 3 70-26 18-58 54-72 38-8 62-18"/>
+      <path fill="none" stroke="var(--route-inner)" stroke-width="3.5" stroke-linecap="round" d="M46 286c54-4 58-40 90-52s50 3 70-26 18-58 54-72 38-8 62-18"/>
+      <circle fill="var(--route-origin)" cx="46" cy="286" r="8"/>
+      <circle fill="var(--route-origin-core)" cx="46" cy="286" r="3.5"/>
+      <circle fill="var(--route-end)" cx="322" cy="118" r="10"/>
+      <circle fill="var(--route-end-core)" cx="322" cy="118" r="4"/>
+    </symbol>
+
+    <symbol id="route-b" viewBox="0 0 390 320">
+      <path fill="none" stroke="var(--route-shadow)" stroke-width="15" stroke-linecap="round" d="M44 280c58-14 72-54 112-58s62 22 88-6 24-64 58-78 34-4 50-8"/>
+      <path fill="none" stroke="var(--route-main)" stroke-width="10" stroke-linecap="round" d="M44 280c58-14 72-54 112-58s62 22 88-6 24-64 58-78 34-4 50-8"/>
+      <path fill="none" stroke="var(--route-inner)" stroke-width="3.5" stroke-linecap="round" d="M44 280c58-14 72-54 112-58s62 22 88-6 24-64 58-78 34-4 50-8"/>
+      <circle fill="var(--route-origin)" cx="44" cy="280" r="8"/>
+      <circle fill="var(--route-origin-core)" cx="44" cy="280" r="3.5"/>
+      <circle fill="var(--route-end)" cx="352" cy="130" r="10"/>
+      <circle fill="var(--route-end-core)" cx="352" cy="130" r="4"/>
+    </symbol>
+  </svg>
+
+  <div class="review-shell">
+    <aside class="rail" aria-label="Prototype navigation">
+      <div class="rail-brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32"><path d="M8 27V17c0-5 4-8 9-8h7"/><path d="M8 27h7"/><circle cx="26" cy="9" r="2.5"/></svg>
+        </span>
+        <span>Throughline</span>
+      </div>
+
+      <div class="rail-meta">
+        <span>Visual prototype</span>
+        <span>v0.1</span>
+      </div>
+
+      <h1 class="rail-title">Wayfinding,<br>with a body<br>in mind.</h1>
+      <p class="rail-intro">A first high-fidelity pass of the access navigation experience. Click through the phone, or jump to any screen.</p>
+
+      <nav class="screen-nav" id="screen-nav" aria-label="Screens">
+        <button data-go="welcome" class="is-current"><span>01</span>Welcome</button>
+        <button data-go="plan"><span>02</span>Plan</button>
+        <button data-go="map"><span>03</span>Map &amp; search</button>
+        <button data-go="alerts"><span>04</span>Alerts</button>
+        <button data-go="options"><span>05</span>Route options</button>
+        <button data-go="detail"><span>06</span>Route detail</button>
+        <button data-go="nav"><span>07</span>Active navigation</button>
+        <button data-go="arrival"><span>08</span>Arrival</button>
+        <button data-go="place"><span>09</span>Place detail</button>
+        <button data-go="report"><span>10</span>Report barrier</button>
+        <button data-go="plus"><span>11</span>Throughline Plus</button>
+        <button data-go="you"><span>12</span>You</button>
+      </nav>
+
+      <div class="rail-controls">
+        <button class="theme-switch" id="theme-switch" aria-pressed="false">
+          <span class="theme-switch-dot"></span>
+          <span id="theme-label">Dark mode</span>
+        </button>
+        <button class="reset-link" id="reset-flow">Reset flow</button>
+      </div>
+
+      <div class="rail-foot">
+        <span>LONDON · 10 CORRIDORS</span>
+        <span>DEC 2026</span>
+      </div>
+    </aside>
+
+    <main class="stage">
+      <header class="stage-head">
+        <div>
+          <span class="stage-overline">Design review / access navigation</span>
+          <h2 id="stage-title">Welcome</h2>
+        </div>
+        <div class="stage-badge"><span></span> Interactive</div>
+      </header>
+
+      <div class="phone" id="phone" data-screen="welcome">
+        <div class="phone-inner">
+          <div class="statusbar" aria-hidden="true">
+            <span class="status-time">9:41</span>
+            <span class="status-icons">
+              <span class="signal"><i></i><i></i><i></i><i></i></span>
+              <span class="wifi">5G</span>
+              <span class="battery"><i></i></span>
+            </span>
+          </div>
+
+          <div class="screens">
+
+            <!-- 01 · WELCOME -->
+            <section class="screen screen--welcome" data-screen="welcome" aria-labelledby="welcome-title">
+              <div class="welcome-top">
+                <div class="welcome-lockup">
+                  <span class="brand-mark brand-mark--paper" aria-hidden="true">
+                    <svg viewBox="0 0 32 32"><path d="M8 27V17c0-5 4-8 9-8h7"/><path d="M8 27h7"/><circle cx="26" cy="9" r="2.5"/></svg>
+                  </span>
+                  <span>Throughline</span>
+                </div>
+                <span class="mono-label mono-label--paper">LONDON · BETA</span>
+              </div>
+
+              <div class="welcome-art" aria-hidden="true">
+                <svg viewBox="0 0 390 470" preserveAspectRatio="xMidYMid slice">
+                  <g class="welcome-grid">
+                    <path d="M0 70h390M0 156h390M0 242h390M0 328h390M70 0v470M156 0v470M242 0v470M328 0v470"/>
+                  </g>
+                  <path class="welcome-road" d="M-30 392c80-18 108-92 186-96s100 58 174 22 98-24 112-18"/>
+                  <path class="welcome-road welcome-road--thin" d="M52-20c12 92-20 120-10 214s34 138 12 286"/>
+                  <path class="welcome-route" d="M28 398c62-2 70-66 128-76s74 22 104-22 26-80 94-104"/>
+                  <path class="welcome-route-inner" d="M28 398c62-2 70-66 128-76s74 22 104-22 26-80 94-104"/>
+                  <circle class="welcome-origin" cx="28" cy="398" r="10"/>
+                  <circle class="welcome-origin-core" cx="28" cy="398" r="4"/>
+                  <circle class="welcome-end" cx="354" cy="196" r="14"/>
+                  <circle class="welcome-end-core" cx="354" cy="196" r="5"/>
+                  <g class="welcome-labels">
+                    <text x="42" y="370">YOUR START</text>
+                    <text x="262" y="176">TATE MODERN</text>
+                    <text x="252" y="267">SOUTH BANK</text>
+                    <text x="50" y="222">WESTMINSTER</text>
+                  </g>
+                </svg>
+                <div class="score-float">
+                  <span class="score-float-kicker">ACCESS</span>
+                  <span class="score-float-number">94</span>
+                  <span class="score-float-label">Excellent</span>
+                </div>
+                <div class="verified-float">
+                  <svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>
+                  <span>Lift verified today</span>
+                </div>
+              </div>
+
+              <div class="welcome-copy">
+                <p class="eyebrow eyebrow--signal">ACCESS, ROUTED</p>
+                <h1 id="welcome-title">Every body has a way through.</h1>
+                <p class="welcome-sub">Find step-free routes, working lifts, quiet streets, and places that actually work for you.</p>
+                <button class="btn btn--signal" data-go="plan">Find my way <svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+                <button class="btn-quiet btn-quiet--paper" data-go="plus">Explore Throughline Plus</button>
+              </div>
+
+              <div class="welcome-foot">
+                <span>10 verified corridors</span>
+                <span>500 places</span>
+                <span>Live barriers</span>
+              </div>
+            </section>
+
+            <!-- 02 · PLAN -->
+            <section class="screen" data-screen="plan" aria-labelledby="plan-title">
+              <div class="screen-scroll plan-scroll">
+                <header class="app-head">
+                  <div>
+                    <p class="eyebrow">SAT 05 DEC · LONDON</p>
+                    <h1 class="screen-title" id="plan-title">Plan a route</h1>
+                  </div>
+                  <button class="avatar" data-go="you" aria-label="Open profile">AO</button>
+                </header>
+
+                <button class="location-row" data-go="map">
+                  <span class="location-dot"><span></span></span>
+                  <span class="location-copy"><strong>Current location</strong><small>Bankside, SE1</small></span>
+                  <svg class="icon icon--muted" aria-hidden="true"><use href="#i-chevron"/></svg>
+                </button>
+
+                <button class="search-field" data-go="map">
+                  <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+                  <span>Where to?</span>
+                  <span class="search-mic"><svg class="icon" aria-hidden="true"><use href="#i-mic"/></svg></span>
+                </button>
+
+                <div class="quick-row" aria-label="Quick destinations">
+                  <button class="quick-chip"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Home</button>
+                  <button class="quick-chip"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>Work</button>
+                  <button class="quick-chip"><svg class="icon" aria-hidden="true"><use href="#i-bookmark"/></svg>Saved</button>
+                  <button class="quick-chip"><svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg>Nearby</button>
+                </div>
+
+                <button class="access-snapshot" data-go="alerts">
+                  <div class="snapshot-weather">
+                    <span class="weather-mark" aria-hidden="true">14°</span>
+                    <span><strong>Light rain</strong><small>Sunset 16:42 · dry window at 14:00</small></span>
+                    <span class="mono-label">LIVE</span>
+                  </div>
+                  <div class="snapshot-rule"></div>
+                  <div class="snapshot-alert">
+                    <span class="alert-symbol"><svg class="icon" aria-hidden="true"><use href="#i-lift"/></svg></span>
+                    <span><strong>2 lift outages near you</strong><small>Both have step-free alternatives</small></span>
+                    <svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg>
+                  </div>
+                  <div class="snapshot-ok">
+                    <svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>
+                    <span>Step-free routes available</span>
+                  </div>
+                </button>
+
+                <div class="section-head">
+                  <h2>Routes that work</h2>
+                  <button class="text-link" data-go="options">See all</button>
+                </div>
+
+                <div class="route-strip">
+                  <button class="route-mini" data-go="detail">
+                    <span class="mini-map">
+                      <svg viewBox="0 0 390 320" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#map-base"/><use href="#route-a"/></svg>
+                      <span class="score-pill">94 <small>ACCESS</small></span>
+                    </span>
+                    <span class="route-mini-body">
+                      <span class="route-mini-title">Step-free via Westminster</span>
+                      <span class="route-mini-meta">18 min · 1.4 km · 1 lift</span>
+                      <span class="pill-row"><span class="pill">No stairs</span><span class="pill">2 benches</span></span>
+                    </span>
+                  </button>
+
+                  <button class="route-mini" data-go="options">
+                    <span class="mini-map mini-map--quiet">
+                      <svg viewBox="0 0 390 320" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#map-base"/><use href="#route-b"/></svg>
+                      <span class="score-pill">88 <small>ACCESS</small></span>
+                    </span>
+                    <span class="route-mini-body">
+                      <span class="route-mini-title">Quietest via Blackfriars</span>
+                      <span class="route-mini-meta">21 min · 1.7 km · 2 lifts</span>
+                      <span class="pill-row"><span class="pill">Low sensory</span><span class="pill">Toilet</span></span>
+                    </span>
+                  </button>
+                </div>
+
+                <div class="section-head section-head--tight">
+                  <h2>Near you</h2>
+                  <button class="text-link" data-go="map">View map</button>
+                </div>
+
+                <div class="near-strip">
+                  <button class="place-mini" data-go="place">
+                    <span class="place-mini-art place-mini-art--toilet"><svg class="icon" aria-hidden="true"><use href="#i-toilet"/></svg></span>
+                    <span class="place-mini-copy"><strong>Accessible toilet</strong><small>4 min · Verified today</small></span>
+                  </button>
+                  <button class="place-mini" data-go="place">
+                    <span class="place-mini-art place-mini-art--cafe"><svg class="icon" aria-hidden="true"><use href="#i-cup"/></svg></span>
+                    <span class="place-mini-copy"><strong>Quiet café</strong><small>8 min · Low noise</small></span>
+                  </button>
+                </div>
+
+                <div class="recent-row">
+                  <span class="recent-icon"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg></span>
+                  <span class="recent-copy"><strong>Tate Modern</strong><small>Yesterday · Access 92</small></span>
+                  <svg class="icon icon--muted" aria-hidden="true"><use href="#i-chevron"/></svg>
+                </div>
+              </div>
+
+              <nav class="dock" aria-label="Main navigation">
+                <button class="dock-item is-active" data-go="plan" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#i-route"/></svg><span>Plan</span></button>
+                <button class="dock-item" data-go="map"><svg class="icon" aria-hidden="true"><use href="#i-map"/></svg><span>Map</span></button>
+                <button class="dock-item" data-go="alerts"><svg class="icon" aria-hidden="true"><use href="#i-bell"/></svg><span>Alerts</span><i class="dock-badge"></i></button>
+                <button class="dock-item" data-go="you"><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg><span>You</span></button>
+              </nav>
+            </section>
+
+            <!-- 03 · MAP -->
+            <section class="screen screen--map" data-screen="map" aria-labelledby="map-title">
+              <div class="map-canvas">
+                <svg class="map-layer" viewBox="0 0 390 320" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#map-base"/><use href="#route-a"/></svg>
+
+                <button class="map-pin map-pin--toilet" style="left:47%;top:40%" aria-label="Accessible toilet, 4 minutes away" data-go="place">
+                  <svg class="icon" aria-hidden="true"><use href="#i-toilet"/></svg>
+                </button>
+                <button class="map-pin map-pin--quiet" style="left:68%;top:32%" aria-label="Quiet café, 8 minutes away" data-go="place">
+                  <svg class="icon" aria-hidden="true"><use href="#i-cup"/></svg>
+                </button>
+                <button class="map-pin map-pin--lift" style="left:32%;top:55%" aria-label="Lift, verified" data-go="place">
+                  <svg class="icon" aria-hidden="true"><use href="#i-lift"/></svg>
+                </button>
+                <span class="map-me" style="left:57%;top:52%" aria-label="Your location"></span>
+
+                <div class="map-top">
+                  <button class="map-search" data-go="map">
+                    <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+                    <span>Search this area</span>
+                  </button>
+                  <button class="map-control" aria-label="Filters" data-toast="Filters opened"><svg class="icon" aria-hidden="true"><use href="#i-sliders"/></svg></button>
+                </div>
+                <div class="map-side">
+                  <button class="map-control" aria-label="Locate me" data-toast="Centred on Bankside"><svg class="icon" aria-hidden="true"><use href="#i-locate"/></svg></button>
+                  <button class="map-control" aria-label="Map layers" data-toast="Access layers opened"><svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg></button>
+                </div>
+                <button class="report-fab" data-go="report"><svg class="icon" aria-hidden="true"><use href="#i-report"/></svg><span>Report</span></button>
+
+                <div class="map-sheet">
+                  <div class="sheet-handle"></div>
+                  <div class="map-sheet-head">
+                    <div><p class="eyebrow">WITHIN 800 M</p><h2 id="map-title">Nearby</h2></div>
+                    <span class="mono-label">24 PLACES</span>
+                  </div>
+                  <div class="chip-scroll">
+                    <button class="filter-chip is-selected">All</button>
+                    <button class="filter-chip">Toilets</button>
+                    <button class="filter-chip">Benches</button>
+                    <button class="filter-chip">Lifts</button>
+                    <button class="filter-chip">Quiet</button>
+                  </div>
+                  <button class="map-place" data-go="place">
+                    <span class="map-place-thumb"><svg viewBox="0 0 390 320" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#map-base"/><use href="#route-b"/></svg></span>
+                    <span class="map-place-copy"><strong>Tate Modern</strong><small>Step-free · Access 92 · 6 min</small><span class="verified-line"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Audited 14 Nov</span></span>
+                    <svg class="icon icon--muted" aria-hidden="true"><use href="#i-chevron"/></svg>
+                  </button>
+                  <button class="map-place" data-go="place">
+                    <span class="map-place-thumb map-place-thumb--paper"><svg class="icon" aria-hidden="true"><use href="#i-toilet"/></svg></span>
+                    <span class="map-place-copy"><strong>Bankside toilet</strong><small>Accessible · 4 min · Open 24h</small><span class="verified-line"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Verified today</span></span>
+                    <svg class="icon icon--muted" aria-hidden="true"><use href="#i-chevron"/></svg>
+                  </button>
+                </div>
+              </div>
+
+              <nav class="dock" aria-label="Main navigation">
+                <button class="dock-item" data-go="plan"><svg class="icon" aria-hidden="true"><use href="#i-route"/></svg><span>Plan</span></button>
+                <button class="dock-item is-active" data-go="map" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#i-map"/></svg><span>Map</span></button>
+                <button class="dock-item" data-go="alerts"><svg class="icon" aria-hidden="true"><use href="#i-bell"/></svg><span>Alerts</span><i class="dock-badge"></i></button>
+                <button class="dock-item" data-go="you"><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg><span>You</span></button>
+              </nav>
+            </section>
+
+            <!-- 04 · ALERTS -->
+            <section class="screen" data-screen="alerts" aria-labelledby="alerts-title">
+              <div class="screen-scroll alerts-scroll">
+                <header class="app-head app-head--simple">
+                  <div><p class="eyebrow">LIVE ACCESS INTELLIGENCE</p><h1 class="screen-title" id="alerts-title">Alerts</h1></div>
+                  <button class="icon-button" aria-label="Filter alerts" data-toast="Filter alerts"><svg class="icon" aria-hidden="true"><use href="#i-sliders"/></svg></button>
+                </header>
+
+                <div class="segmented" role="tablist" aria-label="Alert scope">
+                  <button role="tab" aria-selected="true" class="is-selected">Nearby</button>
+                  <button role="tab" aria-selected="false" data-toast="Saved route alerts">Saved routes</button>
+                </div>
+
+                <div class="alert-summary">
+                  <span class="alert-summary-pulse" aria-hidden="true"></span>
+                  <div><strong>3 verified alerts within 2 km</strong><small>All have a step-free alternative</small></div>
+                  <span class="mono-label">UPDATED 2 MIN</span>
+                </div>
+
+                <article class="alert-card">
+                  <div class="alert-card-top">
+                    <span class="alert-card-icon"><svg class="icon" aria-hidden="true"><use href="#i-lift"/></svg></span>
+                    <div><p class="alert-type">LIFT OUTAGE</p><h2>Green Park — lift 3</h2></div>
+                    <span class="alert-status">VERIFIED</span>
+                  </div>
+                  <p class="alert-card-body">Use the Piccadilly north entrance. The step-free route adds 6 minutes.</p>
+                  <div class="alert-card-meta"><span>420 m away</span><span>Reported 12 min ago</span><span>3 confirmations</span></div>
+                  <div class="alert-actions">
+                    <button class="btn btn--compact" data-go="options">See alternative</button>
+                    <button class="btn-quiet btn-quiet--compact" data-toast="Thanks — confirmation added">Confirm</button>
+                  </div>
+                </article>
+
+                <article class="alert-card alert-card--soft">
+                  <div class="alert-card-top">
+                    <span class="alert-card-icon"><svg class="icon" aria-hidden="true"><use href="#i-construction"/></svg></span>
+                    <div><p class="alert-type">PAVEMENT WORKS</p><h2>Blackfriars Road</h2></div>
+                    <span class="alert-status alert-status--pending">UNVERIFIED</span>
+                  </div>
+                  <p class="alert-card-body">Barrier across the eastern pavement. Road crossing is step-free but unsignalled.</p>
+                  <div class="alert-card-meta"><span>780 m away</span><span>Reported 34 min ago</span><span>1 confirmation</span></div>
+                  <div class="alert-actions">
+                    <button class="btn btn--compact" data-go="options">Route around</button>
+                    <button class="btn-quiet btn-quiet--compact" data-toast="Thanks — confirmation added">Confirm</button>
+                  </div>
+                </article>
+
+                <article class="alert-card alert-card--soft">
+                  <div class="alert-card-top">
+                    <span class="alert-card-icon"><svg class="icon" aria-hidden="true"><use href="#i-noise"/></svg></span>
+                    <div><p class="alert-type">SENSORY</p><h2>South Bank undercroft</h2></div>
+                    <span class="alert-status">VERIFIED</span>
+                  </div>
+                  <p class="alert-card-body">High crowd noise and strobe lighting until 18:00. Quieter route via Upper Ground.</p>
+                  <div class="alert-card-meta"><span>1.1 km away</span><span>Updated 48 min ago</span><span>5 confirmations</span></div>
+                  <div class="alert-actions">
+                    <button class="btn btn--compact" data-go="options">See quieter route</button>
+                    <button class="btn-quiet btn-quiet--compact" data-go="report">Report change</button>
+                  </div>
+                </article>
+              </div>
+
+              <nav class="dock" aria-label="Main navigation">
+                <button class="dock-item" data-go="plan"><svg class="icon" aria-hidden="true"><use href="#i-route"/></svg><span>Plan</span></button>
+                <button class="dock-item" data-go="map"><svg class="icon" aria-hidden="true"><use href="#i-map"/></svg><span>Map</span></button>
+                <button class="dock-item is-active" data-go="alerts" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#i-bell"/></svg><span>Alerts</span><i class="dock-badge"></i></button>
+                <button class="dock-item" data-go="you"><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg><span>You</span></button>
+              </nav>
+            </section>
+
+            <!-- 05 · ROUTE OPTIONS -->
+            <section class="screen" data-screen="options" aria-labelledby="options-title">
+              <div class="screen-scroll options-scroll">
+                <header class="topbar">
+                  <button class="icon-button" data-back aria-label="Go back"><svg class="icon" aria-hidden="true"><use href="#i-arrow-left"/></svg></button>
+                  <div class="topbar-title"><p class="eyebrow">3 OPTIONS</p><h1 id="options-title">Routes to Tate Modern</h1></div>
+                  <button class="icon-button" aria-label="Share route" data-toast="Route link copied"><svg class="icon" aria-hidden="true"><use href="#i-share"/></svg></button>
+                </header>
+
+                <div class="trip-summary">
+                  <span class="trip-line" aria-hidden="true"></span>
+                  <div class="trip-row"><span class="trip-dot"></span><span><small>FROM</small><strong>Bankside, SE1</strong></span></div>
+                  <div class="trip-row"><span class="trip-dot trip-dot--end"></span><span><small>TO</small><strong>Tate Modern</strong></span></div>
+                  <button class="swap-button" aria-label="Swap origin and destination" data-toast="Start and destination swapped"><svg class="icon" aria-hidden="true"><use href="#i-arrow-swap"/></svg></button>
+                  <button class="leave-now"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>Leave now <svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+                </div>
+
+                <div class="option-list">
+                  <article class="route-choice is-selected" tabindex="0">
+                    <div class="route-choice-map">
+                      <svg viewBox="0 0 390 320" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#map-base"/><use href="#route-a"/></svg>
+                      <span class="recommended">RECOMMENDED</span>
+                      <span class="score-badge"><strong>94</strong><small>ACCESS</small></span>
+                    </div>
+                    <div class="route-choice-body">
+                      <div class="route-choice-head"><div><h2>Step-free via Westminster</h2><p>18 min · 1.4 km · 1 lift · 2 benches</p></div><span class="verified-stamp"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>2d</span></div>
+                      <div class="pill-row"><span class="pill">No stairs</span><span class="pill">Working lift</span><span class="pill">Accessible toilet</span></div>
+                      <div class="route-note"><span class="route-note-dot"></span>Quietest before 15:30. Pavement wide throughout.</div>
+                      <div class="option-actions">
+                        <button class="btn btn--compact" data-go="nav">Start</button>
+                        <button class="btn btn--secondary btn--compact" data-go="detail">Preview</button>
+                        <button class="text-link text-link--small" data-toast="Access Score explained">Why 94?</button>
+                      </div>
+                    </div>
+                  </article>
+
+                  <article class="route-choice" tabindex="0">
+                    <div class="route-choice-map">
+                      <svg viewBox="0 0 390 320" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#map-base"/><use href="#route-b"/></svg>
+                      <span class="score-badge"><strong>88</strong><small>ACCESS</small></span>
+                    </div>
+                    <div class="route-choice-body">
+                      <div class="route-choice-head"><div><h2>Quietest via Blackfriars</h2><p>21 min · 1.7 km · 2 lifts · 3 benches</p></div><span class="verified-stamp"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>5d</span></div>
+                      <div class="pill-row"><span class="pill">Low sensory</span><span class="pill">2 lifts</span><span class="pill">Toilet</span></div>
+                      <div class="route-note"><span class="route-note-dot route-note-dot--teal"></span>Adds 3 minutes. 42% quieter at this hour.</div>
+                      <div class="option-actions">
+                        <button class="btn btn--compact" data-go="nav">Start</button>
+                        <button class="btn btn--secondary btn--compact" data-go="detail">Preview</button>
+                        <button class="text-link text-link--small" data-toast="Access Score explained">Why 88?</button>
+                      </div>
+                    </div>
+                  </article>
+
+                  <article class="route-choice" tabindex="0">
+                    <div class="route-choice-map route-choice-map--short">
+                      <svg viewBox="0 0 390 320" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#map-base"/><use href="#route-a"/></svg>
+                      <span class="score-badge"><strong>81</strong><small>ACCESS</small></span>
+                    </div>
+                    <div class="route-choice-body">
+                      <div class="route-choice-head"><div><h2>Fastest via London Bridge</h2><p>15 min · 1.2 km · 2 lifts · 1 bench</p></div><span class="verified-stamp"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>9d</span></div>
+                      <div class="pill-row"><span class="pill">No stairs</span><span class="pill">Crowded</span><span class="pill">2 lifts</span></div>
+                      <div class="route-note"><span class="route-note-dot route-note-dot--coral"></span>Busy at 14:30. One lift has no backup.</div>
+                      <div class="option-actions">
+                        <button class="btn btn--compact" data-go="nav">Start</button>
+                        <button class="btn btn--secondary btn--compact" data-go="detail">Preview</button>
+                        <button class="text-link text-link--small" data-toast="Access Score explained">Why 81?</button>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+
+                <p class="fineprint">Access Scores are based on your profile, verified route data, and live conditions. <button class="inline-link" data-toast="Access Score explained">How scores work</button></p>
+              </div>
+            </section>
+
+            <!-- 06 · ROUTE DETAIL -->
+            <section class="screen" data-screen="detail" aria-labelledby="detail-title">
+              <div class="detail-scroll">
+                <div class="detail-map">
+                  <svg viewBox="0 0 390 320" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#map-base"/><use href="#route-a"/></svg>
+                  <div class="detail-map-top">
+                    <button class="icon-button icon-button--overlay" data-back aria-label="Go back"><svg class="icon" aria-hidden="true"><use href="#i-arrow-left"/></svg></button>
+                    <div class="detail-map-actions">
+                      <button class="icon-button icon-button--overlay" aria-label="Save route" data-toast="Route saved"><svg class="icon" aria-hidden="true"><use href="#i-bookmark"/></svg></button>
+                      <button class="icon-button icon-button--overlay" aria-label="Share route" data-toast="Route link copied"><svg class="icon" aria-hidden="true"><use href="#i-share"/></svg></button>
+                    </div>
+                  </div>
+                  <div class="map-legend"><span class="legend-line"></span>Verified step-free <span class="legend-dot"></span>Rest point</div>
+                </div>
+
+                <div class="detail-sheet">
+                  <div class="sheet-handle"></div>
+                  <div class="detail-title-row">
+                    <div><p class="eyebrow">STEP-FREE ROUTE</p><h1 id="detail-title">Via Westminster</h1><p class="detail-summary">18 min · 1.4 km · Arrive 14:30</p></div>
+                    <div class="score-ring" style="--score:94" aria-label="Access Score 94 out of 100"><span>94</span><small>ACCESS</small></div>
+                  </div>
+                  <div class="verification-stamp"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Verified 2 days ago by a community auditor</span><span class="stamp-id">TL-1842</span></div>
+
+                  <div class="attribute-grid">
+                    <div class="attribute"><svg class="icon" aria-hidden="true"><use href="#i-entrance"/></svg><span><small>Entrance</small><strong>Step-free</strong></span></div>
+                    <div class="attribute"><svg class="icon" aria-hidden="true"><use href="#i-lift"/></svg><span><small>Lift</small><strong>Working · 4 min</strong></span></div>
+                    <div class="attribute"><svg class="icon" aria-hidden="true"><use href="#i-surface"/></svg><span><small>Surface</small><strong>Smooth</strong></span></div>
+                    <div class="attribute"><svg class="icon" aria-hidden="true"><use href="#i-surface"/></svg><span><small>Max gradient</small><strong>4.5%</strong></span></div>
+                    <div class="attribute"><svg class="icon" aria-hidden="true"><use href="#i-bench"/></svg><span><small>Rest points</small><strong>2 benches</strong></span></div>
+                    <div class="attribute"><svg class="icon" aria-hidden="true"><use href="#i-toilet"/></svg><span><small>Toilet</small><strong>At destination</strong></span></div>
+                  </div>
+
+                  <div class="detail-section">
+                    <button class="detail-section-head" aria-expanded="true"><h2>What to expect</h2><svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+                    <div class="detail-copy">
+                      <p>Leave Bankside on the wide riverside path. The crossing at Blackfriars is signalised and level, then a working lift takes you to the upper walkway.</p>
+                      <p>One short 4.5% ramp near the gallery entrance. Two benches on the way. The final 120 m is cobbled but has a smooth accessible strip.</p>
+                    </div>
+                  </div>
+
+                  <div class="detail-section">
+                    <button class="detail-section-head" aria-expanded="true"><h2>Route steps</h2><svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+                    <ol class="step-list">
+                      <li><span class="step-icon"><svg class="icon" aria-hidden="true"><use href="#i-walk"/></svg></span><span><strong>Head east on Bankside</strong><small>280 m · wide pavement</small></span><span class="mono">0:00</span></li>
+                      <li><span class="step-icon"><svg class="icon" aria-hidden="true"><use href="#i-lift"/></svg></span><span><strong>Take lift to upper walkway</strong><small>Working · step-free</small></span><span class="mono">0:06</span></li>
+                      <li><span class="step-icon"><svg class="icon" aria-hidden="true"><use href="#i-bench"/></svg></span><span><strong>Bench rest point</strong><small>Optional · 2 seats</small></span><span class="mono">0:12</span></li>
+                      <li><span class="step-icon"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></span><span><strong>Arrive at Tate Modern</strong><small>Step-free entrance</small></span><span class="mono">0:18</span></li>
+                    </ol>
+                  </div>
+
+                  <div class="before-card">
+                    <div class="before-icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></div>
+                    <div><strong>Before you go</strong><p>Light rain until 15:00. The riverside stretch is exposed; the upper walkway has shelter.</p></div>
+                  </div>
+
+                  <button class="report-link" data-go="report"><svg class="icon" aria-hidden="true"><use href="#i-report"/></svg>Report an issue on this route</button>
+                  <div class="scroll-spacer"></div>
+                </div>
+              </div>
+
+              <div class="sticky-cta">
+                <button class="btn btn--secondary btn--icon-only" aria-label="Save route" data-toast="Route saved"><svg class="icon" aria-hidden="true"><use href="#i-bookmark"/></svg></button>
+                <button class="btn" data-go="nav">Start navigation <svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+              </div>
+            </section>
+
+            <!-- 07 · ACTIVE NAVIGATION -->
+            <section class="screen screen--nav" data-screen="nav" aria-labelledby="nav-title">
+              <div class="nav-map">
+                <svg class="map-layer" viewBox="0 0 390 320" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#map-base"/><use href="#route-a"/></svg>
+                <div class="nav-top">
+                  <button class="icon-button icon-button--overlay" data-go="options" aria-label="End navigation"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+                  <div class="nav-top-title"><span>Step-free via Westminster</span><small id="nav-title">GPS strong · 14:18</small></div>
+                  <button class="icon-button icon-button--overlay" aria-label="Navigation settings" data-toast="Navigation settings"><svg class="icon" aria-hidden="true"><use href="#i-sliders"/></svg></button>
+                </div>
+                <div class="sharing-chip"><span class="sharing-dot"></span>Sharing with Daniel <button data-toast="Live share opened">Manage</button></div>
+                <div class="instruction-card">
+                  <div class="instruction-arrow"><svg class="icon" aria-hidden="true"><use href="#i-turn-right"/></svg></div>
+                  <div class="instruction-copy">
+                    <p class="eyebrow">NEXT TURN</p>
+                    <h1>Turn right in <span class="mono">40 m</span></h1>
+                    <p>Step-free · pavement wide</p>
+                  </div>
+                  <button class="instruction-repeat" aria-label="Repeat voice instruction" data-toast="Instruction repeated"><svg class="icon" aria-hidden="true"><use href="#i-audio"/></svg></button>
+                </div>
+                <div class="nav-map-foot"><span class="map-scale">50 m</span><span class="voice-state"><span class="voice-dot"></span>Voice on</span></div>
+              </div>
+
+              <div class="nav-panel">
+                <div class="sheet-handle"></div>
+                <div class="nav-current">
+                  <div><p class="eyebrow">CURRENT STEP</p><h2>Continue along the river path</h2><p>Next: cross at Blackfriars signal · 120 m</p></div>
+                  <div class="nav-time"><strong>12</strong><span>MIN</span></div>
+                </div>
+                <div class="progress-track"><span style="width:42%"></span><i class="progress-dot" style="left:42%"></i></div>
+                <div class="progress-labels"><span>Start 14:00</span><span>Arrive 14:30</span></div>
+                <div class="nav-actions">
+                  <button data-go="report"><span class="nav-action-icon"><svg class="icon" aria-hidden="true"><use href="#i-report"/></svg></span><span>Report</span></button>
+                  <button data-toast="Help and safety opened"><span class="nav-action-icon"><svg class="icon" aria-hidden="true"><use href="#i-help"/></svg></span><span>Help</span></button>
+                  <button data-toast="Live share opened"><span class="nav-action-icon"><svg class="icon" aria-hidden="true"><use href="#i-share"/></svg></span><span>Share</span></button>
+                  <button data-toggle aria-pressed="true"><span class="nav-action-icon nav-action-icon--on"><svg class="icon" aria-hidden="true"><use href="#i-audio"/></svg></span><span>Voice</span></button>
+                </div>
+                <div class="nav-barrier">
+                  <span class="nav-barrier-icon"><svg class="icon" aria-hidden="true"><use href="#i-construction"/></svg></span>
+                  <span><strong>Pavement works 80 m ahead</strong><small>Verified alternative ready</small></span>
+                  <button class="text-link text-link--small" data-toast="Rerouting around the works">Avoid</button>
+                </div>
+                <div class="nav-next-card">
+                  <span class="nav-next-icon"><svg class="icon" aria-hidden="true"><use href="#i-walk"/></svg></span>
+                  <span><small>NEXT UP</small><strong>Cross at Blackfriars signal</strong><small>120 m · step-free crossing</small></span>
+                  <span class="mono">0:07</span>
+                </div>
+                <button class="nav-end-link" data-go="arrival">I’ve arrived <svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+              </div>
+            </section>
+
+            <!-- 08 · ARRIVAL -->
+            <section class="screen screen--arrival" data-screen="arrival" aria-labelledby="arrival-title">
+              <div class="arrival-map">
+                <svg viewBox="0 0 390 320" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#map-base"/><use href="#route-a"/></svg>
+                <div class="arrival-top"><span class="mono-label">14:30 · TATE MODERN</span><button class="icon-button icon-button--overlay" data-go="plan" aria-label="Close arrival"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+                <div class="arrival-pin"><span></span></div>
+              </div>
+              <div class="arrival-sheet">
+                <div class="sheet-handle"></div>
+                <div class="arrival-check"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></div>
+                <p class="eyebrow">ROUTE COMPLETE</p>
+                <h1 id="arrival-title">You’re here.</h1>
+                <p class="arrival-place">Tate Modern · Bankside</p>
+                <div class="arrival-summary"><span>18 min</span><span>1.4 km</span><span>1 lift</span><span class="arrival-score">Access 94</span></div>
+
+                <div class="verify-block">
+                  <h2>Was the route step-free today?</h2>
+                  <p>One tap keeps the map honest for the next person.</p>
+                  <div class="verify-options">
+                    <button class="verify-choice" data-verify="yes">Yes</button>
+                    <button class="verify-choice" data-verify="mostly">Mostly</button>
+                    <button class="verify-choice" data-verify="no">No</button>
+                  </div>
+                </div>
+
+                <div class="save-row">
+                  <span><strong>Save this route</strong><small>For offline and quick return</small></span>
+                  <button class="toggle" data-toggle aria-pressed="true" aria-label="Save this route"><span></span></button>
+                </div>
+
+                <button class="btn btn--full" data-go="plan">Done</button>
+                <div class="arrival-links">
+                  <button data-toast="Nearest accessible toilet: 2 min"><svg class="icon" aria-hidden="true"><use href="#i-toilet"/></svg>Accessible toilet nearby</button>
+                  <button data-toast="Nearest bench: 1 min"><svg class="icon" aria-hidden="true"><use href="#i-bench"/></svg>Find a seat</button>
+                </div>
+              </div>
+            </section>
+
+            <!-- 09 · PLACE DETAIL -->
+            <section class="screen" data-screen="place" aria-labelledby="place-title">
+              <div class="detail-scroll">
+                <div class="place-hero">
+                  <svg viewBox="0 0 390 280" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                    <rect width="390" height="280" fill="#D6E8E6"/>
+                    <circle cx="320" cy="52" r="34" fill="#F2C94C" opacity=".9"/>
+                    <path d="M0 230c78-18 132 10 204 0s112-24 186-8v58H0v-50Z" fill="#0E6B6B" opacity=".18"/>
+                    <path d="M0 232c84-16 140 10 212-2s114-20 178-6" fill="none" stroke="#0E6B6B" stroke-width="3" opacity=".45"/>
+                    <rect x="32" y="112" width="240" height="118" fill="#A63D22"/>
+                    <rect x="32" y="112" width="240" height="118" fill="url(#brick-pattern)" opacity=".35"/>
+                    <rect x="292" y="74" width="42" height="156" fill="#7E2E1B"/>
+                    <rect x="288" y="66" width="50" height="10" fill="#0B1F2A"/>
+                    <rect x="60" y="88" width="110" height="26" fill="#0B1F2A"/>
+                    <rect x="60" y="88" width="110" height="4" fill="#F2C94C"/>
+                    <g fill="#0B1F2A" opacity=".82">
+                      <rect x="70" y="136" width="34" height="60"/>
+                      <rect x="118" y="136" width="34" height="60"/>
+                      <rect x="166" y="136" width="34" height="60"/>
+                      <rect x="214" y="136" width="34" height="60"/>
+                    </g>
+                    <g fill="#F2C94C" opacity=".68">
+                      <rect x="76" y="146" width="22" height="5"/>
+                      <rect x="124" y="146" width="22" height="5"/>
+                      <rect x="172" y="146" width="22" height="5"/>
+                      <rect x="220" y="146" width="22" height="5"/>
+                    </g>
+                    <path d="M300 108h26v122h-26z" fill="#F7F3EA" opacity=".25"/>
+                    <path d="M0 204h390" stroke="#0B1F2A" stroke-width="2" opacity=".35"/>
+                  </svg>
+                  <defs>
+                    <pattern id="brick-pattern" width="18" height="8" patternUnits="userSpaceOnUse">
+                      <path d="M0 0h18M0 8h18M9 0v4M0 4h9M18 4h-9" stroke="#0B1F2A" stroke-width=".5" opacity=".7"/>
+                    </pattern>
+                  </defs>
+                  <div class="place-hero-top">
+                    <button class="icon-button icon-button--overlay" data-back aria-label="Go back"><svg class="icon" aria-hidden="true"><use href="#i-arrow-left"/></svg></button>
+                    <div class="detail-map-actions">
+                      <button class="icon-button icon-button--overlay" aria-label="Save place" data-toast="Place saved"><svg class="icon" aria-hidden="true"><use href="#i-bookmark"/></svg></button>
+                      <button class="icon-button icon-button--overlay" aria-label="Share place" data-toast="Place link copied"><svg class="icon" aria-hidden="true"><use href="#i-share"/></svg></button>
+                    </div>
+                  </div>
+                  <span class="audit-label">AUDITED 14 NOV 2026</span>
+                </div>
+
+                <div class="place-sheet">
+                  <div class="sheet-handle"></div>
+                  <div class="place-title-row">
+                    <div><p class="eyebrow">GALLERY · BANKSIDE</p><h1 id="place-title">Tate Modern</h1><p class="place-address">Bankside, London SE1 9TG</p></div>
+                    <div class="score-ring" style="--score:92" aria-label="Access Score 92 out of 100"><span>92</span><small>ACCESS</small></div>
+                  </div>
+                  <div class="verification-stamp"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span>Verified 3 weeks ago by Throughline audit</span></div>
+
+                  <div class="section-head section-head--tight"><h2>At a glance</h2><button class="text-link text-link--small" data-toast="All 18 attributes">All 18</button></div>
+                  <div class="glance-grid">
+                    <div class="glance"><span class="glance-icon"><svg class="icon" aria-hidden="true"><use href="#i-entrance"/></svg></span><span><small>Entrance</small><strong>Step-free</strong></span></div>
+                    <div class="glance"><span class="glance-icon"><svg class="icon" aria-hidden="true"><use href="#i-lift"/></svg></span><span><small>Lifts</small><strong>All floors</strong></span></div>
+                    <div class="glance"><span class="glance-icon"><svg class="icon" aria-hidden="true"><use href="#i-toilet"/></svg></span><span><small>Toilet</small><strong>Level 0 + 2</strong></span></div>
+                    <div class="glance"><span class="glance-icon"><svg class="icon" aria-hidden="true"><use href="#i-surface"/></svg></span><span><small>Floor</small><strong>Smooth</strong></span></div>
+                    <div class="glance"><span class="glance-icon"><svg class="icon" aria-hidden="true"><use href="#i-bench"/></svg></span><span><small>Seating</small><strong>Throughout</strong></span></div>
+                    <div class="glance"><span class="glance-icon"><svg class="icon" aria-hidden="true"><use href="#i-noise"/></svg></span><span><small>Noise</small><strong>Quiet before 11</strong></span></div>
+                  </div>
+
+                  <div class="detail-section">
+                    <button class="detail-section-head" aria-expanded="true"><h2>What to expect</h2><svg class="icon" aria-hidden="true"><use href="#i-chevron-down"/></svg></button>
+                    <div class="detail-copy">
+                      <p>The Turbine Hall entrance is level, with automatic doors and a wide, smooth concourse. Lifts to all galleries are working and signed with high-contrast tactile plates.</p>
+                      <p>Accessible toilets are on levels 0 and 2. A quiet room is available on level 4; ask at the information desk. The riverside terrace is exposed and can be loud at peak times.</p>
+                    </div>
+                  </div>
+
+                  <div class="photo-strip" aria-label="Audit photos">
+                    <div class="audit-photo audit-photo--one"><span>Entrance</span></div>
+                    <div class="audit-photo audit-photo--two"><span>Lift</span></div>
+                    <div class="audit-photo audit-photo--three"><span>Toilet</span></div>
+                  </div>
+
+                  <button class="report-link" data-go="report"><svg class="icon" aria-hidden="true"><use href="#i-report"/></svg>Report an issue here</button>
+                  <div class="scroll-spacer"></div>
+                </div>
+              </div>
+
+              <div class="sticky-cta">
+                <button class="btn btn--icon-only btn--secondary" aria-label="Save place" data-toast="Place saved"><svg class="icon" aria-hidden="true"><use href="#i-bookmark"/></svg></button>
+                <button class="btn" data-go="options">Route here <svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+              </div>
+            </section>
+
+            <!-- 10 · REPORT BARRIER -->
+            <section class="screen screen--report" data-screen="report" aria-labelledby="report-title">
+              <div class="report-head">
+                <button class="icon-button" data-back aria-label="Close report"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+                <div><p class="eyebrow">UNDER A MINUTE</p><h1 id="report-title">Report a barrier</h1></div>
+                <span class="mono-label">01 / 03</span>
+              </div>
+
+              <div class="report-progress"><span class="is-done"></span><span id="report-progress-2"></span><span id="report-progress-3"></span></div>
+
+              <div class="report-body" data-report-step="1">
+                <div class="report-intro"><h2>What’s in the way?</h2><p>Choose the closest match. You can add detail next.</p></div>
+                <div class="barrier-grid">
+                  <button class="barrier-option is-selected" data-barrier="lift"><span class="barrier-icon"><svg class="icon" aria-hidden="true"><use href="#i-lift"/></svg></span><span>Lift</span><small>Broken or closed</small></button>
+                  <button class="barrier-option" data-barrier="stairs"><span class="barrier-icon"><svg class="icon" aria-hidden="true"><use href="#i-stairs"/></svg></span><span>Stairs</span><small>No step-free way</small></button>
+                  <button class="barrier-option" data-barrier="works"><span class="barrier-icon"><svg class="icon" aria-hidden="true"><use href="#i-construction"/></svg></span><span>Works</span><small>Construction</small></button>
+                  <button class="barrier-option" data-barrier="surface"><span class="barrier-icon"><svg class="icon" aria-hidden="true"><use href="#i-surface"/></svg></span><span>Surface</span><small>Rough or steep</small></button>
+                  <button class="barrier-option" data-barrier="entrance"><span class="barrier-icon"><svg class="icon" aria-hidden="true"><use href="#i-entrance"/></svg></span><span>Entrance</span><small>Blocked or narrow</small></button>
+                  <button class="barrier-option" data-barrier="noise"><span class="barrier-icon"><svg class="icon" aria-hidden="true"><use href="#i-noise"/></svg></span><span>Noise</span><small>Sensory load</small></button>
+                  <button class="barrier-option" data-barrier="light"><span class="barrier-icon"><svg class="icon" aria-hidden="true"><use href="#i-light"/></svg></span><span>Lighting</span><small>Dark or glare</small></button>
+                  <button class="barrier-option" data-barrier="other"><span class="barrier-icon"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></span><span>Other</span><small>Something else</small></button>
+                </div>
+                <div class="report-tip"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg><span>Reports are checked by two independent people before they go live.</span></div>
+                <div class="report-recent">
+                  <div class="report-recent-head"><p class="eyebrow">RECENT NEARBY</p><span class="mono-label">2 VERIFIED</span></div>
+                  <div class="report-recent-row">
+                    <span class="report-recent-icon report-recent-icon--ok"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>
+                    <span><strong>Lift working again</strong><small>Green Park · 12 min ago</small></span>
+                    <span class="report-recent-status">VERIFIED</span>
+                  </div>
+                  <div class="report-recent-row">
+                    <span class="report-recent-icon"><svg class="icon" aria-hidden="true"><use href="#i-surface"/></svg></span>
+                    <span><strong>Pavement clear</strong><small>Blackfriars Road · 28 min ago</small></span>
+                    <span class="report-recent-status">VERIFIED</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="report-body" data-report-step="2" hidden>
+                <div class="report-intro"><h2>Add the detail</h2><p>Photo and exact place help the next person.</p></div>
+                <button class="photo-drop" data-toast="Camera opened">
+                  <span class="photo-drop-icon"><svg class="icon" aria-hidden="true"><use href="#i-camera"/></svg></span>
+                  <span><strong>Add a photo</strong><small>Optional · faces and plates will be blurred</small></span>
+                  <svg class="icon icon--muted" aria-hidden="true"><use href="#i-plus"/></svg>
+                </button>
+                <div class="report-location">
+                  <div class="report-location-map"><svg viewBox="0 0 390 320" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use href="#map-base"/><use href="#route-a"/></svg><span class="report-pin"></span></div>
+                  <div><p class="eyebrow">LOCATION</p><strong>Green Park station, lift 3</strong><small>Piccadilly north entrance</small><button class="text-link text-link--small" data-toast="Location picker opened">Change</button></div>
+                </div>
+                <div class="field-block">
+                  <p class="field-label">How much does it block you?</p>
+                  <div class="severity-options">
+                    <button class="severity is-selected">Blocks my route</button>
+                    <button class="severity">Makes it harder</button>
+                    <button class="severity">Minor</button>
+                  </div>
+                </div>
+                <div class="field-block">
+                  <p class="field-label">This barrier affects</p>
+                  <div class="chip-wrap"><button class="filter-chip is-selected">Wheelchair</button><button class="filter-chip">Stroller</button><button class="filter-chip">Walker</button><button class="filter-chip">Low vision</button><button class="filter-chip">Sensory</button></div>
+                </div>
+                <div class="field-block">
+                  <label class="field-label" for="report-note">Anything else? <span>Optional · 200 characters</span></label>
+                  <textarea id="report-note" class="note-field" maxlength="200" placeholder="e.g. The lift is closed and there is no sign at street level."></textarea>
+                </div>
+              </div>
+
+              <div class="report-success" data-report-step="3" hidden>
+                <div class="success-mark"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></div>
+                <p class="eyebrow">REPORT RECEIVED</p>
+                <h2>Thanks. This helps the next person.</h2>
+                <p>Your report is pending verification. One more confirmation and it will appear on live routes.</p>
+                <div class="success-status"><span class="status-pulse"></span><span><strong>Pending verification</strong><small>1 of 2 confirmations</small></span></div>
+                <button class="btn btn--full" data-report-reset>Report another barrier</button>
+                <button class="btn-quiet" data-go="plan">Back to plan</button>
+              </div>
+
+              <div class="report-foot" data-report-foot>
+                <button class="btn btn--full" data-report-next>Continue <svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+                <p class="fineprint">You’ll review this before it goes live.</p>
+              </div>
+            </section>
+
+            <!-- 11 · PLUS -->
+            <section class="screen screen--plus" data-screen="plus" aria-labelledby="plus-title">
+              <div class="screen-scroll plus-scroll">
+                <header class="plus-head">
+                  <button class="icon-button" data-go="plan" aria-label="Close Plus"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+                  <span class="brand-mark brand-mark--small" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M8 27V17c0-5 4-8 9-8h7"/><path d="M8 27h7"/><circle cx="26" cy="9" r="2.5"/></svg></span>
+                  <span class="mono-label">PLUS</span>
+                </header>
+
+                <div class="plus-hero">
+                  <p class="eyebrow eyebrow--signal">FOR LONGER, MORE COMPLEX JOURNEYS</p>
+                  <h1 id="plus-title">Keep access open.</h1>
+                  <p>Core navigation is always free. Plus adds the tools for everything else.</p>
+                  <div class="plus-route-art" aria-hidden="true">
+                    <svg viewBox="0 0 350 120" preserveAspectRatio="none">
+                      <path d="M4 106c46-4 54-50 102-56s54 26 88-8 18-36 56-38" fill="none" stroke="#0E6B6B" stroke-width="12" stroke-linecap="round"/>
+                      <path d="M4 106c46-4 54-50 102-56s54 26 88-8 18-36 56-38" fill="none" stroke="#F2C94C" stroke-width="4" stroke-linecap="round"/>
+                      <circle cx="4" cy="106" r="7" fill="#0E6B6B"/>
+                      <circle cx="250" cy="4" r="9" fill="#F2C94C" stroke="#0B1F2A" stroke-width="2"/>
+                    </svg>
+                    <span class="plus-route-label">Your way, uninterrupted</span>
+                  </div>
+                </div>
+
+                <div class="comparison">
+                  <div class="comparison-head"><span></span><span>Free</span><span>Plus</span></div>
+                  <div class="comparison-row"><span>Access-aware routing</span><span class="yes"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span><span class="yes"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span></div>
+                  <div class="comparison-row"><span>Live barrier alerts</span><span class="yes"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span><span class="yes"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span></div>
+                  <div class="comparison-row"><span>Offline city packs</span><span class="no">—</span><span class="yes"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span></div>
+                  <div class="comparison-row"><span>Multi-stop journeys</span><span class="no">—</span><span class="yes"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span></div>
+                  <div class="comparison-row"><span>Voice-first guidance</span><span class="no">—</span><span class="yes"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span></div>
+                  <div class="comparison-row"><span>Unlimited saved routes</span><span class="no">1 saved</span><span class="yes"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span></div>
+                </div>
+
+                <div class="billing-block">
+                  <div class="billing-toggle" role="group" aria-label="Billing period">
+                    <button data-billing="monthly">Monthly</button>
+                    <button class="is-selected" data-billing="annual">Annual <span>Save 37%</span></button>
+                  </div>
+                  <div class="price-row"><span class="price" id="plus-price">£29.99</span><span class="price-period" id="plus-period">per year</span></div>
+                  <p class="price-note" id="plus-note">That’s £2.50 a month. Cancel anytime.</p>
+                </div>
+
+                <button class="btn btn--full btn--signal" data-toast="7-day free trial started">Start 7-day free trial</button>
+                <button class="btn-quiet btn-quiet--center" data-go="plan">Continue with Free</button>
+                <p class="plus-fineprint">7 days free, then £29.99/year. Renews automatically. Cancel in your app store settings. Restore purchases.</p>
+
+                <div class="trust-note"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg><span>No ads. No sale of location data. Safety features never paywalled.</span></div>
+              </div>
+            </section>
+
+            <!-- 12 · YOU -->
+            <section class="screen" data-screen="you" aria-labelledby="you-title">
+              <div class="screen-scroll you-scroll">
+                <header class="app-head app-head--simple">
+                  <div><p class="eyebrow">TRUST CENTRE</p><h1 class="screen-title" id="you-title">You</h1></div>
+                  <button class="icon-button" aria-label="Settings" data-toast="Settings"><svg class="icon" aria-hidden="true"><use href="#i-sliders"/></svg></button>
+                </header>
+
+                <div class="profile-card">
+                  <span class="profile-avatar">AO</span>
+                  <div class="profile-copy"><h2>Amara Okafor</h2><p>London · Member since 2025</p><span class="plus-badge">PLUS MEMBER</span></div>
+                  <button class="icon-button" aria-label="Edit profile" data-toast="Edit profile"><svg class="icon" aria-hidden="true"><use href="#i-edit"/></svg></button>
+                </div>
+
+                <div class="access-summary">
+                  <div><p class="eyebrow">YOUR PRIMARY ACCESS PROFILE</p><h2>Power wheelchair</h2><p>Step-free · low sensory · max gradient 8%</p></div>
+                  <button class="text-link" data-toast="Edit access profile">Edit</button>
+                </div>
+
+                <div class="you-section">
+                  <p class="you-section-label">ACCESS</p>
+                  <button class="settings-row" data-toast="Access profiles"><span class="settings-icon"><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg></span><span><strong>Access profiles</strong><small>1 primary · 1 additional</small></span><svg class="icon icon--muted" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+                  <button class="settings-row" data-toast="Guidance settings"><span class="settings-icon"><svg class="icon" aria-hidden="true"><use href="#i-audio"/></svg></span><span><strong>Guidance</strong><small>Voice on · haptics strong</small></span><svg class="icon icon--muted" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+                  <button class="settings-row" data-toast="Saved routes and places"><span class="settings-icon"><svg class="icon" aria-hidden="true"><use href="#i-bookmark"/></svg></span><span><strong>Saved routes and places</strong><small>8 saved · 2 offline packs</small></span><svg class="icon icon--muted" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+                </div>
+
+                <div class="you-section">
+                  <p class="you-section-label">TRUST &amp; SAFETY</p>
+                  <button class="settings-row" data-toast="Trusted contacts"><span class="settings-icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></span><span><strong>Trusted contacts</strong><small>Daniel · consent active</small></span><svg class="icon icon--muted" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+                  <button class="settings-row" data-go="plus"><span class="settings-icon"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></span><span><strong>Subscription</strong><small>Plus · renews 4 Jun 2027</small></span><svg class="icon icon--muted" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+                  <button class="settings-row" data-toast="Privacy and data"><span class="settings-icon"><svg class="icon" aria-hidden="true"><use href="#i-lock"/></svg></span><span><strong>Privacy and data</strong><small>Location history off</small></span><svg class="icon icon--muted" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+                </div>
+
+                <div class="you-section">
+                  <p class="you-section-label">APP</p>
+                  <button class="settings-row" data-toast="Accessibility settings"><span class="settings-icon"><svg class="icon" aria-hidden="true"><use href="#i-light"/></svg></span><span><strong>Accessibility</strong><small>Text size · contrast · motion</small></span><svg class="icon icon--muted" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+                  <button class="settings-row" data-toast="Help and support"><span class="settings-icon"><svg class="icon" aria-hidden="true"><use href="#i-help"/></svg></span><span><strong>Help and support</strong><small>FAQ · contact · report a problem</small></span><svg class="icon icon--muted" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+                  <button class="settings-row" data-toast="About Throughline"><span class="settings-icon"><svg class="icon" aria-hidden="true"><use href="#i-info"/></svg></span><span><strong>About</strong><small>Version 0.1 · terms · privacy</small></span><svg class="icon icon--muted" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+                </div>
+
+                <p class="you-version">THROUGHLINE 0.1 · LONDON PILOT</p>
+              </div>
+            </section>
+
+          </div>
+          <div class="home-bar" aria-hidden="true"></div>
+        </div>
+      </div>
+
+      <p class="stage-foot">Prototype only · Tap any screen or use the rail · No production data</p>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
