@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="docs/assets/brand-mark.png" width="76" height="76" alt="Throughline route mark">
+
 # Throughline
 
 ### Every body has a way through.
