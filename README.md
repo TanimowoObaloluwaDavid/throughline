@@ -13,7 +13,7 @@ Access-aware navigation for London.
 ![go_router](https://img.shields.io/badge/navigation-go__router%2018-0B1F2A?style=flat-square)
 ![Status](https://img.shields.io/badge/status-design%20%2B%20Flutter%20milestone-F2C94C?style=flat-square&labelColor=0B1F2A)
 
-[Product PRD](docs/Throughline_PRD.md) · [Interactive prototype](design/index.html) · [Design system](design/DESIGN_SYSTEM.md) · [Flutter app](app/)
+[Live prototype](https://tanimowoobaloluwadavid.github.io/throughline/) · [Product PRD](docs/Throughline_PRD.md) · [Design system](design/DESIGN_SYSTEM.md) · [Flutter app](app/)
 
 </div>
 
@@ -142,7 +142,7 @@ throughline/
 
 ## Run the prototype
 
-The approved visual prototype is dependency-free and runs directly in the browser.
+[Open the live prototype](https://tanimowoobaloluwadavid.github.io/throughline/) or run it locally. It is dependency-free and opens directly in the browser.
 
 ```powershell
 start design/index.html
