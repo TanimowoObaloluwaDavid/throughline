@@ -16,10 +16,10 @@ Access-aware navigation for London.
 </div>
 
 <p align="center">
-  <img src="docs/screenshots/showcase.png" alt="Throughline screens: welcome, plan, map, route options, arrival, and barrier reporting." width="900">
+  <img src="docs/screenshots/showcase-light.png" alt="Throughline screens: welcome, plan, map, route options, arrival, and barrier reporting." width="100%">
 </p>
 
-<p align="center"><sub>Welcome · Plan · Map · Route options · Arrival · Report a barrier</sub></p>
+<p align="center"><sub>Welcome · Plan · Map &amp; search · Route options · Arrival · Report a barrier</sub></p>
 
 ## The short version
 
@@ -44,35 +44,17 @@ The product is designed around disabled and disabled-adjacent journeys, includin
 
 ## A look inside
 
-<table>
-  <tr>
-    <td align="center"><img src="docs/screenshots/light/welcome.png" width="220" alt="Throughline welcome screen"><br><sub><strong>Welcome</strong><br>A promise, not a pitch.</sub></td>
-    <td align="center"><img src="docs/screenshots/light/plan.png" width="220" alt="Throughline plan screen"><br><sub><strong>Plan</strong><br>The day’s routes at a glance.</sub></td>
-    <td align="center"><img src="docs/screenshots/light/map.png" width="220" alt="Throughline map screen"><br><sub><strong>Map &amp; search</strong><br>Access-aware places, not pins.</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="docs/screenshots/light/options.png" width="220" alt="Throughline route options screen"><br><sub><strong>Route options</strong><br>Compare the way through.</sub></td>
-    <td align="center"><img src="docs/screenshots/light/arrival.png" width="220" alt="Throughline arrival screen"><br><sub><strong>Arrival</strong><br>Confidence at the final metre.</sub></td>
-    <td align="center"><img src="docs/screenshots/light/report.png" width="220" alt="Throughline barrier report screen"><br><sub><strong>Report a barrier</strong><br>Under a minute. Useful to everyone.</sub></td>
-  </tr>
-</table>
+The interface is designed to hold up at speed, outdoors, and across both themes. The dark theme is a full token inversion, not a dimmed light theme.
 
 <details>
-<summary><strong>View dark mode</strong></summary>
+<summary><strong>Open the dark-mode gallery</strong></summary>
 <br>
-<table>
-  <tr>
-    <td align="center"><img src="docs/screenshots/dark/welcome.png" width="220" alt="Throughline welcome screen in dark mode"></td>
-    <td align="center"><img src="docs/screenshots/dark/plan.png" width="220" alt="Throughline plan screen in dark mode"></td>
-    <td align="center"><img src="docs/screenshots/dark/map.png" width="220" alt="Throughline map screen in dark mode"></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="docs/screenshots/dark/options.png" width="220" alt="Throughline route options screen in dark mode"></td>
-    <td align="center"><img src="docs/screenshots/dark/arrival.png" width="220" alt="Throughline arrival screen in dark mode"></td>
-    <td align="center"><img src="docs/screenshots/dark/report.png" width="220" alt="Throughline barrier report screen in dark mode"></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="docs/screenshots/showcase-dark.png" alt="Throughline dark-mode screens: welcome, plan, map, route options, arrival, and barrier reporting." width="100%">
+</p>
 </details>
+
+Individual light and dark captures for every screen live in `docs/screenshots/light/` and `docs/screenshots/dark/`.
 
 ## The twelve-screen journey
 
